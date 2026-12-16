@@ -1,0 +1,6 @@
+{
+  "thresholds": {
+    "isolation_forest": 0.502883389295493,
+    "autoencoder": 0.8754993677139282
+  }
+}
