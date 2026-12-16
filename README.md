@@ -167,6 +167,3 @@ Streamlit serves the dashboard at `http://localhost:8501` by default. The sideba
 - The autoencoder has low recall at the frozen threshold. Its zero observed warm false positives should be read alongside the 231 fraud cases it missed.
 - The policy rules were written for this project as review cues. The Stage 4 top-three retrieval had 41.2% noise among the true-fraud flags. Explanations describe recorded transaction facts and applicable rules. Explaining a model's internal decision requires separate attribution analysis.
 
-## Screenshots
-
-_Placeholder for overview and transaction-detail screenshots._
